@@ -1,4 +1,7 @@
 variables:
+  #all_purpose_cluster_id:
+  #  lookup: #allows to retrieve cluster id and they use ${var.all_purpose_cluster_id} in job yml
+  #    cluster: "Valeria's Cluster"
   ds3_v2_sn:
     type: "complex"
     default:
