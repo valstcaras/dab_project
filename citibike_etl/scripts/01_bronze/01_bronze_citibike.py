@@ -1,7 +1,7 @@
 from pyspark.sql.types import StructType, StructField, StringType, DecimalType, TimestampType
 from pyspark.sql.functions import create_map, lit
 import sys
-
+# parameters are specified in a list for the python task. need to refrence by position
 pipeline_id = sys.argv[1]
 run_id = sys.argv[2]
 task_id = sys.argv[3]
@@ -24,7 +24,7 @@ schema = StructType([
     StructField("member_casual", StringType(), True), 
 ])
 
-df = spark.read.csv(f"/Volumes/{catalog}/00_landing/source_citibike_data/JC-202503-citibike-tripdata.csv", schema=schema, header=True)
+df = spark.read.csv(f"/Volumes/{catalog}/00_landing/source_citibike_datw/JC-202503-citibike-tripdata.csv", schema=schema, header=True)
 
 df = df.withColumn("metadata", 
               create_map(
