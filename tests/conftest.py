@@ -10,7 +10,8 @@ sys.path.append(os.getcwd())
 def spark():
     try:
         from databricks.connect import DatabricksSession
-        spark = DatabricksSession.builder.getOrCreate()
+        # added severless for this workspace
+        spark = DatabricksSession.builder.serverless().getOrCreate()
     except ImportError:
         try:
             from pyspark.sql import SparkSession

@@ -2,7 +2,7 @@
 
 import datetime
 from src.utils.datetime_utils import timestamp_to_date_col
-
+# spark argument is a fucntion refers to conftest/fixture
 def test_timestamp_to_date_col(spark):
             
     # Create a DataFrame with a known timestamp column using a datetime object
